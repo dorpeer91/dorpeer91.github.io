@@ -11,7 +11,7 @@ When we solve problems - we acquire knowledge.
 When we build things - we learn skills.
 When we fix things - we learn how those things work. 
 
-But when we start problem solving, building and fixing things with AI, we break t connection between building/fixing and learning. When we build something with AI we don’t know how that thing works, and when it stops working - we don't know how to fix it. 
+But when we start problem solving, building and fixing things with AI, we break the connection between building/fixing and learning. When we build something with AI we don’t know how that thing works, and when it stops working - we don't know how to fix it. 
 
 The more we build and fix with AI, we’re putting ourselves on a dangerous path towards a world made of technology we don’t understand, and therefore cannot fix once it stops working. In such a world malfunction and error can quickly snowball into catastrophe.
 

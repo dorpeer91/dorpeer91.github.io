@@ -1,6 +1,7 @@
 ---
 title: HPE Flex Solutions
 date: 2025-08-11
+draft: true
 params:
   showDate: true
   credits:

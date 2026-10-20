@@ -1,6 +1,6 @@
 ---
 date: '2025-08-11T16:36:38+02:00'
-draft: false
+draft: true
 title: 'HPE StoreOnce'
 description:
 params:

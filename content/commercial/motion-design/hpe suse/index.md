@@ -1,6 +1,7 @@
 ---
 title: HPE Suse
 date: 2025-02-03
+draft: true
 params:
   showDate: true
   credits:
