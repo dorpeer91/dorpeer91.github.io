@@ -1,7 +1,7 @@
 ---
 date: '2026-12-16T15:31:52+01:00'
 draft: false
-title: 'HPE Gl Intelligence'
+title: 'HPE GL Intelligence'
 description:
 params:
   showDate: true
