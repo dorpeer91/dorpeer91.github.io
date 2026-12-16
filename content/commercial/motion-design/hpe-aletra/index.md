@@ -1,7 +1,7 @@
 ---
 date: 2026-03-25
-draft: true
-title: Hpe Aletra
+draft: false
+title: HPE Alletra MP B10000
 params:
   showDate: true
   credits:

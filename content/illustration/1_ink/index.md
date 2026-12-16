@@ -130,5 +130,44 @@ resources:
   params:
     date: 2021-01-01
     size: 1
-
+- src: images/flight_2026-10.jpg
+  title: Flight
+  params:
+    date: 2026-10-01
+    size: 1
+- src: images/indnegev-backstage.jpg
+  title: InDNegev Backstage
+  params:
+    date: 2026-11-23
+    size: 1
+- src: images/urban-sketch_003.jpg
+  title: Urban Sketch 3
+  params:
+    date: 2026-11-25
+    size: 0.5
+- src: images/urban-sketch_005.jpg
+  title: Urban Sketch 5
+  params:
+    date: 2026-11-25
+    size: 0.5
+- src: images/urban-sketch_007.jpg
+  title: Urban Sketch 7
+  params:
+    date: 2026-11-25
+    size: 0.5
+- src: images/urban-sketch_010.jpg
+  title: Urban Sketch 10
+  params:
+    date: 2026-11-25
+    size: 0.5
+- src: images/urban-sketch_012.jpg
+  title: Urban Sketch 12
+  params:
+    date: 2026-11-25
+    size: 0.5
+- src: images/urban-sketch_013.jpg
+  title: Urban Sketch 13
+  params:
+    date: 2026-11-25
+    size: 0.5
 ---

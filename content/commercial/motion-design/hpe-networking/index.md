@@ -1,7 +1,7 @@
 ---
 date: '2025-08-11T16:41:52+02:00'
-draft: true
-title: 'Hpe Networking'
+draft: false
+title: 'HPE Networking'
 description:
 params:
   showDate: true

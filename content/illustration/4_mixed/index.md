@@ -55,5 +55,20 @@ resources:
   params:
     date: 2014-09-10
     size:
+- src: images/park-couples.jpg
+  title: Park Couples
+  params:
+    date: 2026-08-10
+    size:
+- src: images/passage-lobby.jpg
+  title: Kino Lobby
+  params:
+    date: 2026-10-10
+    size:
+- src: images/sketch-group_002.jpg
+  title: Sketch Group 2
+  params:
+    date: 2026-09-01
+    size:
 ---
 

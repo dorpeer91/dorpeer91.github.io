@@ -1,7 +1,7 @@
 ---
-title: HPE Suse
+title: "HPE: SAP, Suse, Intel"
 date: 2025-02-03
-draft: true
+draft: false
 params:
   showDate: true
   credits:

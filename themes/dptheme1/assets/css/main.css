@@ -292,7 +292,12 @@ footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    div {
+        padding-inline: 3px;
+    }
 }
+
+
 
 /* homepage paragraph */
 

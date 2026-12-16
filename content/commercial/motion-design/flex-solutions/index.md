@@ -1,7 +1,7 @@
 ---
-title: HPE Flex Solutions
-date: 2025-08-11
-draft: true
+title: "HPE: Flex Solutions"
+date: "2025-08-11"
+draft: false
 params:
   showDate: true
   credits:
