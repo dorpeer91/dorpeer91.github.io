@@ -170,4 +170,14 @@ resources:
   params:
     date: 2026-11-25
     size: 0.5
+- src: images/chencha_26-12-06_01_v01.jpg
+  title: Urban Sketch 13
+  params:
+    date: 2026-12-06
+    size: 1
+- src: images/bus_2026-12-18.jpg
+  title: Urban Sketch 13
+  params:
+    date: 2026-12-18
+    size: 1
 ---
